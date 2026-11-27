@@ -1,0 +1,47 @@
+## QuizArena
+- [Home](Home)
+- [Project overview](Project-Overview)
+- [Requirements specification](Requirements-Specification)
+  - [Functional requirements](Functional-Requirements)
+  - [Nonfunctional requirements](Nonfunctional-Requirements)
+  - [Business rules](Business-Rules)
+  - [Technologies](Technologies)
+  - [Architecture](Architecture)
+
+## QA documentation
+- [QA policy](QA-Policy)
+- [QA strategy](QA-Strategy)
+- [Test plan](Test-Plan)
+- [Test scenarios and cases](Test-Scenarios)
+- [Test techniques](Test-Techniques)
+- [Traceability matrix](Traceability-Matrix)
+- [Quality metrics](Quality-Metrics)
+- [Execution report](Execution-Report)
+- [QA final report](QA-Final-Report)
+
+## Cases (63)
+- [Authentication cases](Case-Authentication)
+- [Quiz lifecycle cases](Case-Quizzes)
+- [Questions and alternatives cases](Case-Questions)
+- [Participation cases](Case-Participation)
+- [Results and scoring cases](Case-Results)
+- [Ranking cases](Case-Ranking)
+- [UI API integration cases](Case-UI-API-Integration)
+
+## Automation and exploration
+- [Automation strategy](Automation-Strategy)
+- [API automation](API-Automation)
+- [Cypress automation](Cypress-Automation)
+- [Playwright automation](Playwright-Automation)
+- [Automation results](Automation-Results)
+- [API test report](API-Test-Report)
+- [Cypress test report](Cypress-Test-Report)
+- [Playwright exploration report](Playwright-Exploration-Report)
+- [Automation limitations](Automation-Limitations)
+
+## Defects
+- [Defects](Defects)
+- [BUG-DOC-001](BUG-DOC-001)
+- [BUG-QUESTION-001](BUG-QUESTION-001)
+- [BUG-API-001](BUG-API-001)
+- [BUG-API-002](BUG-API-002)

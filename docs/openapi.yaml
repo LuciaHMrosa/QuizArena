@@ -1,0 +1,230 @@
+openapi: 3.0.3
+info:
+  title: QuizArena API
+  version: 1.0.0
+  description: API REST da aplicação QuizArena. A autenticação usa sessão HTTP e cookie.
+servers:
+  - url: http://localhost:3000
+tags:
+  - name: Autenticação
+  - name: Quizzes
+  - name: Participação
+  - name: Ranking
+paths:
+  /health:
+    get:
+      summary: Verifica disponibilidade
+      responses:
+        '200': { description: Serviço disponível }
+  /api/auth/register:
+    post:
+      tags: [Autenticação]
+      summary: Cadastra usuário e inicia sessão
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [name, email, password]
+              properties:
+                name: { type: string, example: Maria Quiz }
+                email: { type: string, format: email, example: maria@example.com }
+                password: { type: string, minLength: 8, example: Segredo123 }
+      responses:
+        '201': { description: Usuário criado }
+        '400': { description: Dados inválidos }
+        '409': { description: E-mail já cadastrado }
+  /api/auth/login:
+    post:
+      tags: [Autenticação]
+      summary: Autentica usuário
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [email, password]
+              properties:
+                email: { type: string, format: email }
+                password: { type: string }
+      responses:
+        '200': { description: Sessão iniciada }
+        '401': { description: Credenciais inválidas }
+  /api/auth/me:
+    get:
+      tags: [Autenticação]
+      summary: Identifica usuário da sessão
+      responses:
+        '200': { description: Usuário autenticado }
+        '401': { description: Sessão ausente }
+  /api/auth/logout:
+    post:
+      tags: [Autenticação]
+      summary: Encerra sessão
+      responses:
+        '204': { description: Sessão encerrada }
+  /api/quizzes:
+    get:
+      tags: [Quizzes]
+      summary: Lista quizzes publicados
+      responses:
+        '200': { description: Lista de quizzes sem respostas corretas }
+    post:
+      tags: [Quizzes]
+      summary: Cria quiz em rascunho
+      security: [{ sessionCookie: [] }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [title]
+              properties:
+                title: { type: string, minLength: 3, maxLength: 80 }
+                description: { type: string }
+      responses:
+        '201': { description: Quiz criado }
+        '400': { description: Título inválido }
+        '401': { description: Sessão ausente }
+  /api/quizzes/{id}:
+    parameters:
+      - { name: id, in: path, required: true, schema: { type: string } }
+    get:
+      tags: [Quizzes]
+      summary: Consulta quiz publicado sem revelar gabarito
+      responses:
+        '200': { description: Quiz consultado }
+        '404': { description: Quiz indisponível }
+    patch:
+      tags: [Quizzes]
+      summary: Atualiza rascunho próprio
+      security: [{ sessionCookie: [] }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties: { title: { type: string }, description: { type: string } }
+      responses:
+        '200': { description: Quiz atualizado }
+        '403': { description: Usuário não é proprietário }
+        '409': { description: Quiz não está em rascunho }
+    delete:
+      tags: [Quizzes]
+      summary: Exclui rascunho sem participações
+      security: [{ sessionCookie: [] }]
+      responses:
+        '204': { description: Quiz excluído }
+        '403': { description: Usuário não é proprietário }
+        '409': { description: Quiz não pode ser excluído }
+  /api/quizzes/{id}/questions:
+    post:
+      tags: [Quizzes]
+      summary: Adiciona pergunta a rascunho próprio
+      security: [{ sessionCookie: [] }]
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [prompt, options, correctOption]
+              properties:
+                prompt: { type: string }
+                options: { type: array, minItems: 2, items: { type: string } }
+                correctOption: { type: integer, minimum: 0 }
+      responses:
+        '201': { description: Pergunta criada }
+        '400': { description: Dados inválidos }
+  /api/quizzes/{id}/publish:
+    post:
+      tags: [Quizzes]
+      summary: Publica quiz com perguntas
+      security: [{ sessionCookie: [] }]
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: Quiz publicado }
+        '422': { description: Quiz não possui perguntas válidas }
+  /api/quizzes/{id}/questions/{questionId}:
+    patch:
+      tags: [Quizzes]
+      summary: Edita uma pergunta de rascunho próprio
+      security: [{ sessionCookie: [] }]
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string } }
+        - { name: questionId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                prompt: { type: string }
+                options: { type: array, minItems: 2, items: { type: string } }
+                correctOption: { type: integer, minimum: 0 }
+      responses:
+        '200': { description: Pergunta atualizada }
+        '400': { description: Dados inválidos }
+        '403': { description: Usuário não é proprietário }
+        '409': { description: Quiz não está em rascunho }
+  /api/quizzes/{id}/close:
+    post:
+      tags: [Quizzes]
+      summary: Encerra quiz publicado
+      security: [{ sessionCookie: [] }]
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: Quiz encerrado }
+        '409': { description: Estado incompatível }
+  /api/quizzes/{id}/attempts:
+    post:
+      tags: [Participação]
+      summary: Envia respostas e calcula resultado
+      security: [{ sessionCookie: [] }]
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [answers]
+              properties:
+                answers: { type: array, items: { type: integer }, example: [1, 1] }
+      responses:
+        '201': { description: Participação registrada e pontuação retornada }
+        '400': { description: Respostas inválidas ou incompletas }
+        '403': { description: Tentativa do proprietário }
+        '409': { description: Participação duplicada }
+  /api/quizzes/{id}/results:
+    get:
+      tags: [Participação]
+      summary: Consulta resultado próprio ou total de participações do proprietário
+      security: [{ sessionCookie: [] }]
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: Resultado consultado }
+        '404': { description: Resultado não encontrado }
+  /api/ranking:
+    get:
+      tags: [Ranking]
+      summary: Lista participações ordenadas por percentual, horário e nome
+      responses:
+        '200': { description: Ranking global }
+components:
+  securitySchemes:
+    sessionCookie:
+      type: apiKey
+      in: cookie
+      name: connect.sid

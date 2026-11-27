@@ -1,0 +1,18 @@
+[77ms] [ERROR] Refused to apply style from 'http://localhost:3000/swagger-ui.css' because its MIME type ('text/html') is not a supported stylesheet MIME type.
+[80ms] [ERROR] 404: http://localhost:3000/swagger-ui-standalone-preset.js
+[81ms] [ERROR] 404: http://localhost:3000/swagger-ui-bundle.js
+[81ms] [ERROR] Refused to execute script from 'http://localhost:3000/swagger-ui-bundle.js' because its MIME type ('text/html') is not executable.
+[82ms] [ERROR] 404: http://localhost:3000/swagger-ui-init.js
+[82ms] [ERROR] Refused to execute script from 'http://localhost:3000/swagger-ui-standalone-preset.js' because its MIME type ('text/html') is not executable.
+[82ms] [ERROR] Refused to execute script from 'http://localhost:3000/swagger-ui-init.js' because its MIME type ('text/html') is not executable.
+[115ms] [ERROR] 404: http://localhost:3000/favicon-32x32.png
+[153ms] [ERROR] 404: http://localhost:3000/favicon-16x16.png
+
+Reprodução anterior à correção temporária (26/11/2026, porta 3000); transcrição detalhada em `.playwright-mcp/console-2026-11-26T20-50-27-066Z.log`.
+
+Reprodução restaurada em 26/11/2026, porta 3001 (Playwright MCP):
+[61ms] Refused to apply style from `http://localhost:3001/swagger-ui.css` because MIME type `text/html` is not a supported stylesheet MIME type.
+[68ms] HTTP 404 `http://localhost:3001/swagger-ui-bundle.js`; refused to execute as HTML MIME.
+[71ms] HTTP 404 `http://localhost:3001/swagger-ui-init.js` and `swagger-ui-standalone-preset.js`; refused to execute as HTML MIME.
+
+Saída detalhada atual: `.playwright-mcp/console-2026-11-26T21-22-06-557Z.log`.

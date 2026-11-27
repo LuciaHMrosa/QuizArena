@@ -1,0 +1,16 @@
+{
+  "name": "quiz-arena",
+  "version": "1.0.0",
+  "description": "Aplicação de quizzes e portfólio de QA — QuizArena",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js",
+    "test:api": "node --test tests/api/*.test.js",
+    "test:e2e": "cypress run",
+    "test": "npm run test:api && npm run test:e2e"
+  },
+  "dependencies": { "bcryptjs": "^2.4.3", "ejs": "^3.1.10", "express": "^4.21.2", "express-session": "^1.18.1", "swagger-ui-express": "^5.0.1", "yaml": "^2.7.0" },
+  "devDependencies": { "cypress": "^14.5.4" },
+  "engines": { "node": ">=20" }
+}

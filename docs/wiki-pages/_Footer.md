@@ -1,0 +1,1 @@
+QuizArena · QA learning project · Defects preserved for reproducible practice · [Repository](https://github.com/LuciaHMrosa/QuizArena) · [README](https://github.com/LuciaHMrosa/QuizArena#readme)

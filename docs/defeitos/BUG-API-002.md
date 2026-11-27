@@ -1,0 +1,65 @@
+# 🐞 BUG-API-002 — API converte alternativas numéricas para texto
+
+## 🐞 Descrição do Defeito
+
+POST /api/quizzes/{id}/questions aceita alternativas numéricas, embora o contrato OpenAPI declare cada item de options como string. A implementação converte os valores silenciosamente.
+
+## 📋 Informações
+
+| **Campo** | **Informação** |
+|---|---|
+| **ID** | BUG-API-002 |
+| **Data** | 26/11/2026 |
+| **Prioridade** | Média |
+| **Severidade** | Baixa |
+| **Status** | Aberto e reproduzível localmente; Issue GitHub não publicada |
+| **Requisito** | RF03 — Perguntas; contrato OpenAPI options.items.type=string |
+| **Caso de Teste** | CT-API-QUESTION-001 |
+| **Cenário** | CTN-QUESTION-INPUT-TYPE |
+
+## 🔐 Pré-Condições
+
+Usuário autenticado como proprietário de quiz em rascunho.
+
+## 🔄 Passos para Reprodução
+
+1. Criar quiz draft por POST /api/quizzes.
+2. Enviar POST /api/quizzes/{id}/questions com prompt “Opções numéricas?”, options [1, 2] e correctOption 0.
+3. Conferir status e corpo.
+
+## ✅ Resultado Esperado
+
+HTTP 400 por opções com tipo não permitido; questão não é armazenada.
+
+## ❌ Resultado Atual
+
+HTTP 201; API converte os itens numéricos para "1" e "2".
+
+## 🧪 Dados de Teste
+
+| **Campo** | **Valor** |
+|---|---|
+| **prompt** | Opções numéricas? |
+| **options** | [1, 2] |
+| **correctOption** | 0 |
+
+## 📸 Evidências
+
+Teste automatizado CT-API-QUESTION-001 falhou em 26/11/2026: status obtido 201, esperado 400. Saída Node test runner no relatório de execução.
+
+## 💻 Ambiente
+
+- **Aplicação:** QuizArena local, API REST
+- **Ambiente:** Node.js 24.13.0
+- **Tecnologias:** Express / JSON
+
+## 🔗 Rastreabilidade
+
+- RF03 — Adicionar perguntas e alternativas
+- RN05 — Alternativas válidas
+- OpenAPI /api/quizzes/{id}/questions, items string
+- CTN-QUESTION-INPUT-TYPE / CT-API-QUESTION-001
+
+## 📌 Observação
+
+Reproduzido na suíte API; comportamento preservado para acompanhamento.
