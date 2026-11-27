@@ -13,7 +13,7 @@ Ao abrir a documentação Swagger, a estrutura HTML carregava, mas o CSS e os sc
 | **Data** | 26/11/2026 |
 | **Prioridade** | Média |
 | **Severidade** | Média |
-| **Status** | Aberto e reproduzível localmente; Issue GitHub pendente de autorização/publicação |
+| **Status** | Aberto e reproduzível; [Issue GitHub #1](https://github.com/LuciaHMrosa/QuizArena/issues/1) |
 | **Requisito** | RF09 — Documentação da API |
 | **Caso de Teste** | CT-DOC-001 |
 | **Cenário** | CTN-DOC-UI |
@@ -65,4 +65,8 @@ Swagger UI renderiza o contrato, com estilos e operações disponíveis; recurso
 
 ## 📌 Observação
 
-Durante uma rodada anterior, a correção temporária montou `swaggerUi.serve` e `swaggerUi.setup` no middleware `/api-docs`; o reteste então renderizou 16 operações sem erros. A pedido da autora, o estado defeituoso foi restaurado para que BUG-DOC-001 continue reproduzível: o handler atual devolve HTML, porém não serve os assets na raiz. Issue preparada para publicação após a revisão e autorização.
+Durante uma rodada anterior, a correção temporária montou `swaggerUi.serve` e `swaggerUi.setup` no middleware `/api-docs`; o reteste então renderizou 16 operações sem erros. A pedido da autora, o estado defeituoso foi restaurado para que BUG-DOC-001 continue reproduzível: o handler atual devolve HTML, porém não serve os assets na raiz.
+
+**Prioridade/severidade:** média, pois a documentação visual fica inutilizável para consumidores da API, enquanto o YAML e os endpoints REST continuam disponíveis.
+
+**Issue pública:** [BUG-DOC-001 #1](https://github.com/LuciaHMrosa/QuizArena/issues/1).

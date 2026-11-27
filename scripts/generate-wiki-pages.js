@@ -103,10 +103,16 @@ await save('Automation-Results.md', 'Automation results', linked(automated));
 await save('Automation-Limitations.md', 'Automation limitations', `The API suite covers selected backend rules and runs with ephemeral in-process state. Cypress covers seven chosen web flows and one mobile-width viewport, not all screens or browsers. A later rerun ended after five cases without a final runner summary; it is not counted as a complete run. Playwright missions are exploratory and EX-02 is incomplete. Performance, concurrency, offensive security and broad compatibility have not been assessed. Store persistence does not survive a process restart.\n\nSee [[Execution report]], [[API test report]], [[Cypress test report]], and [[Playwright exploration report]].`);
 
 const defects = ['BUG-DOC-001','BUG-QUESTION-001','BUG-API-001','BUG-API-002'];
-await save('Defects.md', 'Defects index', `Four confirmed reproducible defects remain open; no GitHub issues exist until the repository and issues are published. After issue creation, replace each placeholder with its issue URL.\n\n${defects.map(id => `- [[${id}]] — [Issue URL pending](https://github.com/LuciaHMrosa/QuizArena/issues)`).join('\n')}\n\nThe local reproduction records and evidence live under \`docs/defeitos/\` and \`docs/evidencias/\` in the project repository.`);
+const issueUrls = {
+  'BUG-DOC-001':'https://github.com/LuciaHMrosa/QuizArena/issues/1',
+  'BUG-API-002':'https://github.com/LuciaHMrosa/QuizArena/issues/2',
+  'BUG-QUESTION-001':'https://github.com/LuciaHMrosa/QuizArena/issues/3',
+  'BUG-API-001':'https://github.com/LuciaHMrosa/QuizArena/issues/4',
+};
+await save('Defects.md', 'Defects index', `Four confirmed reproducible defects remain open. The corresponding public GitHub Issues are linked below.\n\n${defects.map(id => `- [[${id}]] — [GitHub Issue](${issueUrls[id]})`).join('\n')}\n\nReproduction records and evidence are also stored under \`docs/defeitos/\` and \`docs/evidencias/\` in the project repository.`);
 for (const id of defects) {
   const path = `docs/defeitos/${id}.md`;
-  await save(`${id}.md`, id, linked(await read(path)));
+  await save(`${id}.md`, id, `${linked(await read(path))}\n\n## GitHub issue\n\n[Open ${id}](${issueUrls[id]})`);
 }
 
 const sidebar = `## QuizArena\n- [[Home]]\n- [[Project overview]]\n- [[Requirements specification]]\n  - [[Functional requirements]]\n  - [[Nonfunctional requirements]]\n  - [[Business rules]]\n  - [[Technologies]]\n  - [[Architecture]]\n\n## QA documentation\n- [[QA policy]]\n- [[QA strategy]]\n- [[Test plan]]\n- [[Test scenarios and cases]]\n- [[Test techniques]]\n- [[Traceability matrix]]\n- [[Quality metrics]]\n- [[Execution report]]\n- [[QA final report]]\n\n## Cases (63)\n- [[Authentication cases]]\n- [[Quiz lifecycle cases]]\n- [[Questions and alternatives cases]]\n- [[Participation cases]]\n- [[Results and scoring cases]]\n- [[Ranking cases]]\n- [[UI API integration cases]]\n\n## Automation and exploration\n- [[Automation strategy]]\n- [[API automation]]\n- [[Cypress automation]]\n- [[Playwright automation]]\n- [[Automation results]]\n- [[API test report]]\n- [[Cypress test report]]\n- [[Playwright exploration report]]\n- [[Automation limitations]]\n\n## Defects\n- [[Defects]]\n${defects.map(id => `- [[${id}]]`).join('\n')}`;

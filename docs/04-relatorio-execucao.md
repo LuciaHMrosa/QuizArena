@@ -35,7 +35,7 @@ EX-01 foi parcial em `http://localhost:3001`: cadastro, criação de draft/pergu
 
 ## Defeitos confirmados e publicação
 
-Há 4 defeitos abertos e reproduzíveis: BUG-DOC-001, BUG-QUESTION-001, BUG-API-001 e BUG-API-002. Registros locais em `defeitos/` estão preparados para Issue. Nenhuma Issue foi criada: repositório remoto ainda não foi publicado. Não há defeito corrigido nesta revisão.
+Há 4 defeitos abertos e reproduzíveis: BUG-DOC-001 ([Issue #1](https://github.com/LuciaHMrosa/QuizArena/issues/1)), BUG-API-002 ([Issue #2](https://github.com/LuciaHMrosa/QuizArena/issues/2)), BUG-QUESTION-001 ([Issue #3](https://github.com/LuciaHMrosa/QuizArena/issues/3)) e BUG-API-001 ([Issue #4](https://github.com/LuciaHMrosa/QuizArena/issues/4)). Registros locais em `defeitos/` estão vinculados às Issues. Não há defeito corrigido nesta revisão.
 
 ## Artefatos relacionados
 

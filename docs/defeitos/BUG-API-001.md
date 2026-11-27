@@ -12,7 +12,7 @@ O contrato do endpoint define name como string, mas a API converte valores receb
 | **Data** | 26/11/2026 |
 | **Prioridade** | Média |
 | **Severidade** | Média |
-| **Status** | Aberto e reproduzível localmente; Issue GitHub não publicada |
+| **Status** | Aberto e reproduzível; [Issue GitHub #4](https://github.com/LuciaHMrosa/QuizArena/issues/4) |
 | **Requisito** | RF01 — Cadastro; contrato OpenAPI name:string |
 | **Caso de Teste** | CT-API-AUTH-002 |
 | **Cenário** | CTN-AUTH-INPUT-TYPE |
@@ -62,3 +62,7 @@ Teste automatizado CT-API-AUTH-002 falhou em 26/11/2026: status obtido 201, espe
 ## 📌 Observação
 
 Reproduzido na suíte API; comportamento preservado para acompanhamento.
+
+**Prioridade/severidade:** média, pois aceita dados de perfil incompatíveis com o contrato, embora não haja evidência de impacto sobre autenticação ou autorização.
+
+**Issue pública:** [BUG-API-001 #4](https://github.com/LuciaHMrosa/QuizArena/issues/4).

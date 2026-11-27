@@ -22,7 +22,7 @@ Foram documentados 63 casos manuais/estruturados (19 na matriz principal e 44 co
 3. **BUG-API-001:** campo numérico `name` é aceito no cadastro (201 em vez de 400).
 4. **BUG-API-002:** alternativas numéricas são convertidas e aceitas (201 em vez de 400).
 
-Todos permanecem abertos e reproduzíveis; registros detalhados estão em `docs/defeitos/`. Os testes com falha são resultados esperados da suíte de QA diante dos defeitos. Nenhuma Issue do GitHub foi criada.
+Todos permanecem abertos e reproduzíveis; registros detalhados estão em `docs/defeitos/` e vinculados às [quatro Issues públicas](https://github.com/LuciaHMrosa/QuizArena/issues). Os testes com falha são resultados esperados da suíte de QA diante dos defeitos.
 
 ## Limitações
 

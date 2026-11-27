@@ -79,11 +79,8 @@ Comece pela [análise ArenaCup](docs/00-analise-arenacup.md), depois consulte [r
 
 ## GitHub
 
-O diretório local está preparado para publicação independente. Nesta sessão não há ação de criação de repositório no conector GitHub disponível; portanto nenhum repositório, Wiki ou Pull Request é declarado como criado. Depois de criar `LuciaHMrosa/QuizArena` no GitHub, conecte o remoto e envie a branch:
+- [Repositório público QuizArena](https://github.com/LuciaHMrosa/QuizArena), branch `main`.
+- [Wiki completa](https://github.com/LuciaHMrosa/QuizArena/wiki), com páginas-fonte versionadas também em `docs/wiki-pages/`.
+- [Issues de defeitos confirmados](https://github.com/LuciaHMrosa/QuizArena/issues): BUG-DOC-001 (#1), BUG-API-002 (#2), BUG-QUESTION-001 (#3) e BUG-API-001 (#4).
 
-```bash
-git remote add origin https://github.com/LuciaHMrosa/QuizArena.git
-git push -u origin main
-```
-
-O material para copiar ao Wiki permanece em `docs/`; uma Wiki hospedada e Issues devem ser criadas após publicação e apenas quando houver defeitos reais confirmados.
+Os resultados de QA permanecem registrados com as falhas observadas; os quatro defeitos continuam intencionalmente reproduzíveis.

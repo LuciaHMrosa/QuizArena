@@ -14,7 +14,7 @@ POST /api/quizzes/{id}/questions aceita alternativas numéricas, embora o contra
 | **Data** | 26/11/2026 |
 | **Prioridade** | Média |
 | **Severidade** | Baixa |
-| **Status** | Aberto e reproduzível localmente; Issue GitHub não publicada |
+| **Status** | Aberto e reproduzível; [Issue GitHub #2](https://github.com/LuciaHMrosa/QuizArena/issues/2) |
 | **Requisito** | RF03 — Perguntas; contrato OpenAPI options.items.type=string |
 | **Caso de Teste** | CT-API-QUESTION-001 |
 | **Cenário** | CTN-QUESTION-INPUT-TYPE |
@@ -65,6 +65,15 @@ Teste automatizado CT-API-QUESTION-001 falhou em 26/11/2026: status obtido 201, 
 ## 📌 Observação
 
 Reproduzido na suíte API; comportamento preservado para acompanhamento.
+
+**Prioridade/severidade:** prioridade média para alinhar validação ao contrato; severidade baixa porque há conversão previsível de entrada e não há impacto confirmado na participação nem exposição de dados.
+
+**Issue pública:** [BUG-API-002 #2](https://github.com/LuciaHMrosa/QuizArena/issues/2).
+
+
+## GitHub issue
+
+[Open BUG-API-002](https://github.com/LuciaHMrosa/QuizArena/issues/2)
 
 ---
 

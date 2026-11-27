@@ -15,7 +15,7 @@ O editor permite adicionar e editar perguntas, mas não oferece ação de remoç
 | **Data** | 26/11/2026 |
 | **Prioridade** | Média |
 | **Severidade** | Média |
-| **Status** | Aberto e reproduzível localmente; Issue GitHub não publicada |
+| **Status** | Aberto e reproduzível; [Issue GitHub #3](https://github.com/LuciaHMrosa/QuizArena/issues/3) |
 | **Requisito** | RF03 — Gerenciar perguntas; remoção incluída no escopo revisado |
 | **Caso de Teste** | CT-QUESTION-006 |
 | **Cenário** | CTN-QUESTION-MANAGE |
@@ -70,7 +70,16 @@ Não há botão de remoção no editor e a requisição DELETE retorna HTTP 404 
 
 ## 📌 Observação
 
-Comportamento reproduzido após a solicitação atual incluir explicitamente remoção de perguntas. Nenhuma alteração foi feita para contornar ou esconder o resultado. Relato preparado para Issue após autorização de publicação do repositório.
+Comportamento reproduzido após a solicitação atual incluir explicitamente remoção de perguntas. Nenhuma alteração foi feita para contornar ou esconder o resultado.
+
+**Prioridade/severidade:** média, pois impede corrigir uma pergunta sem recriar o quiz e perder trabalho de autoria; não há perda de dados publicados nem exposição de informação.
+
+**Issue pública:** [BUG-QUESTION-001 #3](https://github.com/LuciaHMrosa/QuizArena/issues/3).
+
+
+## GitHub issue
+
+[Open BUG-QUESTION-001](https://github.com/LuciaHMrosa/QuizArena/issues/3)
 
 ---
 
