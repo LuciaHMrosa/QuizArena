@@ -34,7 +34,7 @@
 | **ID** | CT-RANK-001 |
 | **Título** | Ordenação por percentual e desempates |
 | **Objetivo** | validar critérios do ranking. |
-| **Tipo** | Positivo |
+| **Tipo** | Manual — Positivo |
 | **Técnica aplicada** | Não indicada no registro original. |
 | **Rastreabilidade** | RF08, RN10. |
 | **Status** | 🟠 Parcial |
@@ -72,7 +72,7 @@ API ordenou participações do fixture por 100% antes de 0%; regra horária/nome
 | **ID** | CT-RANK-002 |
 | **Título** | Empate por horário e nome |
 | **Objetivo** | testar critérios secundários do ranking; RF08/RN10. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · COMB |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -109,7 +109,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-RANK-003 |
 | **Título** | Ranking vazio e múltiplos quizzes |
 | **Objetivo** | validar estado vazio e agregação global; RF08. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · EP/INT |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |

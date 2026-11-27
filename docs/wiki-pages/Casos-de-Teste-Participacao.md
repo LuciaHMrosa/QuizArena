@@ -34,7 +34,7 @@
 | **ID** | CT-PLAY-001 |
 | **Título** | Participação com todas corretas |
 | **Objetivo** | calcular pontuação e percentual. |
-| **Tipo** | Positivo |
+| **Tipo** | Manual — Positivo |
 | **Técnica aplicada** | Não indicada no registro original. |
 | **Rastreabilidade** | RF06, RF07, RN09, RN10. |
 | **Status** | 🟢 Aprovado |
@@ -72,7 +72,7 @@ API retornou 2/2 e 100%; Cypress repetiu o fluxo; exploração Playwright anteri
 | **ID** | CT-PLAY-002 |
 | **Título** | Respostas incompletas |
 | **Objetivo** | exigir uma opção válida por questão. |
-| **Tipo** | Negativo |
+| **Tipo** | Manual — Negativo |
 | **Técnica aplicada** | Não indicada no registro original. |
 | **Rastreabilidade** | RF06, RN09. |
 | **Status** | ⚪ Não Executado |
@@ -110,7 +110,7 @@ Não executado / NE / Pendente.
 | **ID** | CT-PLAY-003 |
 | **Título** | Repetir participação |
 | **Objetivo** | impedir segunda tentativa. |
-| **Tipo** | Negativo |
+| **Tipo** | Manual — Negativo |
 | **Técnica aplicada** | Não indicada no registro original. |
 | **Rastreabilidade** | RF06, RN08. |
 | **Status** | 🟢 Aprovado |
@@ -148,7 +148,7 @@ API retornou 409 na segunda participação, preservando a primeira / Aprovado / 
 | **ID** | CT-PLAY-004 |
 | **Título** | Proprietário tenta jogar |
 | **Objetivo** | impedir auto participação. |
-| **Tipo** | Negativo |
+| **Tipo** | Manual — Negativo |
 | **Técnica aplicada** | Não indicada no registro original. |
 | **Rastreabilidade** | RF06, RN07. |
 | **Status** | ⚪ Não Executado |
@@ -185,7 +185,7 @@ Não executado / NE / Pendente.
 | **ID** | CT-PLAY-005 |
 | **Título** | Gabarito não exposto publicamente |
 | **Objetivo** | proteger resposta correta. |
-| **Tipo** | Negativo |
+| **Tipo** | Manual — Negativo |
 | **Técnica aplicada** | Não indicada no registro original. |
 | **Rastreabilidade** | RF05, RF06, RN07. |
 | **Status** | 🟢 Aprovado |
@@ -223,7 +223,7 @@ propriedade `correctOption` ausente no detalhe público / Aprovado / `npm run te
 | **ID** | CT-PLAY-006 |
 | **Título** | Uma resposta incorreta e nenhuma correta |
 | **Objetivo** | validar score 0 e score parcial; RF06/RF07/RN10. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · COMB |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -260,7 +260,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-PLAY-007 |
 | **Título** | Vetor de resposta curto, longo e não numérico |
 | **Objetivo** | validar cardinalidade e tipo; RF06/RN09. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · BVA/EP |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -297,7 +297,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-PLAY-008 |
 | **Título** | Índice de resposta nas fronteiras |
 | **Objetivo** | validar índice permitido e fora do conjunto; RF06/RN09. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · BVA |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -334,7 +334,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-PLAY-009 |
 | **Título** | Anônimo, autor, quiz fechado e quiz draft |
 | **Objetivo** | validar elegibilidade por sessão, autoria e estado; RF06/RN07. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · DT |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -371,7 +371,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-PLAY-013 |
 | **Título** | Corpo de participação ausente ou malformado |
 | **Objetivo** | verificar robustez da submissão de respostas; RF06/RN09/RNF05. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · EP/negativo |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -408,7 +408,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-PLAY-014 |
 | **Título** | Participação em quiz encerrado |
 | **Objetivo** | testar elegibilidade no estado closed; RF04/RF06/RN06/RN07. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · STM/DT |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |

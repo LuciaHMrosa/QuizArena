@@ -34,7 +34,7 @@
 | **ID** | CT-AUTH-001 |
 | **Título** | Cadastro válido |
 | **Objetivo** | criar conta e iniciar sessão. |
-| **Tipo** | Positivo |
+| **Tipo** | Manual — Positivo |
 | **Técnica aplicada** | Não indicada no registro original. |
 | **Rastreabilidade** | RF01, RN01, RN02. |
 | **Status** | 🟢 Aprovado |
@@ -73,7 +73,7 @@ conta criada e sessão aberta na exploração Playwright e CT-WEB-AUTH-001 / Apr
 | **ID** | CT-AUTH-002 |
 | **Título** | E-mail duplicado |
 | **Objetivo** | impedir duas contas com mesmo e-mail, ignorando caixa. |
-| **Tipo** | Negativo |
+| **Tipo** | Manual — Negativo |
 | **Técnica aplicada** | Não indicada no registro original. |
 | **Rastreabilidade** | RF01, RN02. |
 | **Status** | ⚪ Não Executado |
@@ -111,7 +111,7 @@ Não executado / NE / Pendente.
 | **ID** | CT-AUTH-003 |
 | **Título** | Senha menor que 8 caracteres |
 | **Objetivo** | rejeitar senha curta. |
-| **Tipo** | Negativo |
+| **Tipo** | Manual — Negativo |
 | **Técnica aplicada** | Não indicada no registro original. |
 | **Rastreabilidade** | RF01, RN01. |
 | **Status** | ⚪ Não Executado |
@@ -148,7 +148,7 @@ Não executado / NE / Pendente.
 | **ID** | CT-AUTH-004 |
 | **Título** | Login e logout |
 | **Objetivo** | validar ciclo de sessão. |
-| **Tipo** | Positivo |
+| **Tipo** | Manual — Positivo |
 | **Técnica aplicada** | Não indicada no registro original. |
 | **Rastreabilidade** | RF01. |
 | **Status** | ⚪ Não Executado |
@@ -188,7 +188,7 @@ Não executado / NE / Pendente.
 | **ID** | CT-AUTH-005 |
 | **Título** | Nome no limite inferior |
 | **Objetivo** | validar fronteira do nome; RF01/RN01. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · BVA |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -225,7 +225,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-AUTH-006 |
 | **Título** | Nome vazio e espaços |
 | **Objetivo** | validar classe inválida de nome; RF01/RN01. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · EP/BVA |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -262,7 +262,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-AUTH-007 |
 | **Título** | Senha nos limites 7 e 8 |
 | **Objetivo** | conferir o limiar mínimo; RF01/RN01. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · BVA |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -299,7 +299,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-AUTH-008 |
 | **Título** | Login com caixa e espaços nas extremidades |
 | **Objetivo** | verificar normalização prevista do e-mail; RF01/RN02. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · EP |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -336,7 +336,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-AUTH-009 |
 | **Título** | Login de usuário inexistente e senha incorreta |
 | **Objetivo** | separar duas classes inválidas sem revelar qual credencial existe; RF01. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · EP |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -373,7 +373,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-AUTH-010 |
 | **Título** | Identidade e logout via UI/API |
 | **Objetivo** | validar ciclo completo de sessão; RF01. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · UC/INT |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -410,7 +410,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-AUTH-011 |
 | **Título** | Reutilização do cookie após logout |
 | **Objetivo** | verificar se o cookie que autenticou uma sessão continua aceito depois do logout; RF01/RNF03. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · STM/segurança |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |

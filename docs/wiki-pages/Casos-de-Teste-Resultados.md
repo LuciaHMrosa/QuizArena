@@ -34,7 +34,7 @@
 | **ID** | CT-PLAY-010 |
 | **Título** | Participação repetida e resultado próprio/terceiro |
 | **Objetivo** | garantir tentativa única e privacidade; RF06/RF07/RN08. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · DT/STM |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -71,7 +71,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-PLAY-011 |
 | **Título** | Resultado do proprietário e quiz sem participação |
 | **Objetivo** | validar visão agregada do dono e resultado inexistente de participante; RF07. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · EP |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -108,7 +108,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-PLAY-012 |
 | **Título** | Resultado percentual com divisão não inteira |
 | **Objetivo** | conferir arredondamento percentual; RF07/RN10. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · BVA/COMB |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -145,7 +145,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-RESULT-002 |
 | **Título** | Acesso a resultado sem autenticação e por terceiro |
 | **Objetivo** | validar a privacidade do resultado individual; RF07/RNF03. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · DT/privacidade |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |

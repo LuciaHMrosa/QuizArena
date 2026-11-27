@@ -42,7 +42,7 @@ const title=x.h.replace(/\s*\([PN]\)\s*$/,'').replace(/\s*\(M\s*·\s*[^)]+\)\s*$
 const actual=fld(x.b,'Obtido/status/evidência')||fld(x.b,'Obtido / status / evidência');
 let status='Não Executado';if(/reprovad|failed/i.test(actual))status='Reprovado';else if(/parcial/i.test(actual))status='Parcial';else if(/aprovad|passou/i.test(actual))status='Aprovado';else if(/bloquead/i.test(actual))status='Bloqueado';else if(/reproduzível com falha/i.test(actual))status='Falha reproduzível, status formal não indicado';else if(!/NE|não executado|pendente|não capturada/i.test(actual))status='Status formal não indicado';
 const steps=[...fld(x.b,'Passos').matchAll(/(?:^|\s)(\d+)\.\s+([\s\S]*?)(?=\s+\d+\.\s+|$)/g)].map(a=>[a[1],a[2].trim().replace(/\.$/,'')]);
-return{id:x.h.match(/CT-[A-Z0-9-]+/)?.[0]||'',title,type:typ==='P'?'Positivo':typ==='N'?'Negativo':'Não informado no caso',tech,
+return{id:x.h.match(/CT-[A-Z0-9-]+/)?.[0]||'',title,type:typ==='P'?'Manual — Positivo':typ==='N'?'Manual — Negativo':'Manual',tech,
 objective:fld(x.b,'Objetivo')||fld(x.b,'Objetivo/rastreabilidade'),trace:fld(x.b,'Rastreabilidade'),pre:fld(x.b,'Pré-condições')||fld(x.b,'Pré-condição/dados'),data:fld(x.b,'Dados')||fld(x.b,'Pré-condição/dados'),
 steps,expected:fld(x.b,'Esperado'),actual,status};});
 const groups=[

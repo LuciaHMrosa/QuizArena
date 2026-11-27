@@ -34,7 +34,7 @@
 | **ID** | CT-QUESTION-001 |
 | **Título** | Duas e quatro alternativas válidas |
 | **Objetivo** | validar mínimo e máximo suportados pela interface; RF03/RN05. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · BVA |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -71,7 +71,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-QUESTION-002 |
 | **Título** | Enunciado e alternativas em branco |
 | **Objetivo** | validar campos vazios e whitespace; RF03/RN05. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · EP |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -108,7 +108,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-QUESTION-003 |
 | **Título** | Índice correto abaixo, dentro e acima do limite |
 | **Objetivo** | validar fronteiras do índice correto; RF03/RN05. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · BVA |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -145,7 +145,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-QUESTION-004 |
 | **Título** | Proprietário edita conteúdo e gabarito |
 | **Objetivo** | validar edição de pergunta em draft; RF03/RN04–RN05. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · UC |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -182,7 +182,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-QUESTION-005 |
 | **Título** | Editar pergunta de outro quiz e após publicação |
 | **Objetivo** | testar autoria e imutabilidade após publicar; RF03/RN04/RN09. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · DT/STM |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -219,7 +219,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-QUESTION-006 |
 | **Título** | Remover pergunta do rascunho |
 | **Objetivo** | validar solicitação atual de remoção de pergunta; requisito de revisão funcional. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · UC |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -256,7 +256,7 @@ Pendente / NE até reproduzir; registrar ausência de ação/rota se confirmado.
 | **ID** | CT-QUESTION-007 |
 | **Título** | Matriz de edição por autoria e estado |
 | **Objetivo** | avaliar a interação entre proprietário, não proprietário, draft e published; RF03/RN04/RN05. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · DT/STM |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -293,7 +293,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-QUESTION-008 |
 | **Título** | Tipo e limites do índice da alternativa correta |
 | **Objetivo** | conferir índice correto numérico e suas fronteiras; RF03/RN05. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · EP/BVA |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |

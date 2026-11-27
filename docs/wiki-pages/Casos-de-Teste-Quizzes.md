@@ -34,7 +34,7 @@
 | **ID** | CT-QUIZ-001 |
 | **Título** | Criar rascunho autenticado |
 | **Objetivo** | criar quiz com título válido. |
-| **Tipo** | Positivo |
+| **Tipo** | Manual — Positivo |
 | **Técnica aplicada** | Não indicada no registro original. |
 | **Rastreabilidade** | RF02, RN03. |
 | **Status** | ⚪ Não Executado |
@@ -72,7 +72,7 @@ Não executado / NE / Pendente.
 | **ID** | CT-QUIZ-002 |
 | **Título** | Criar sem autenticação |
 | **Objetivo** | bloquear operação protegida sem sessão. |
-| **Tipo** | Negativo |
+| **Tipo** | Manual — Negativo |
 | **Técnica aplicada** | Não indicada no registro original. |
 | **Rastreabilidade** | RF02, RN03. |
 | **Status** | ⚪ Não Executado |
@@ -109,7 +109,7 @@ Não executado / NE / Pendente.
 | **ID** | CT-QUIZ-003 |
 | **Título** | Título fora dos limites |
 | **Objetivo** | validar mínimo e máximo do título. |
-| **Tipo** | Negativo |
+| **Tipo** | Manual — Negativo |
 | **Técnica aplicada** | Não indicada no registro original. |
 | **Rastreabilidade** | RF02, RN03. |
 | **Status** | ⚪ Não Executado |
@@ -146,7 +146,7 @@ Não executado / NE / Pendente.
 | **ID** | CT-QUIZ-004 |
 | **Título** | Bloqueio de alteração por não proprietário |
 | **Objetivo** | impedir edição de quiz alheio. |
-| **Tipo** | Negativo |
+| **Tipo** | Manual — Negativo |
 | **Técnica aplicada** | Não indicada no registro original. |
 | **Rastreabilidade** | RF02, RN04. |
 | **Status** | ⚪ Não Executado |
@@ -184,7 +184,7 @@ Não executado / NE / Pendente.
 | **ID** | CT-QUIZ-005 |
 | **Título** | Pergunta sem alternativas suficientes |
 | **Objetivo** | exigir pelo menos duas opções e índice correto válido. |
-| **Tipo** | Negativo |
+| **Tipo** | Manual — Negativo |
 | **Técnica aplicada** | Não indicada no registro original. |
 | **Rastreabilidade** | RF03, RN05. |
 | **Status** | ⚪ Não Executado |
@@ -221,7 +221,7 @@ Não executado / NE / Pendente.
 | **ID** | CT-QUIZ-006 |
 | **Título** | Publicar quiz vazio |
 | **Objetivo** | impedir publicação sem pergunta. |
-| **Tipo** | Negativo |
+| **Tipo** | Manual — Negativo |
 | **Técnica aplicada** | Não indicada no registro original. |
 | **Rastreabilidade** | RF04, RN06. |
 | **Status** | ⚪ Não Executado |
@@ -258,7 +258,7 @@ Não executado / NE / Pendente.
 | **ID** | CT-QUIZ-007 |
 | **Título** | Publicar quiz com pergunta válida |
 | **Objetivo** | tornar desafio disponível após conteúdo válido. |
-| **Tipo** | Positivo |
+| **Tipo** | Manual — Positivo |
 | **Técnica aplicada** | Não indicada no registro original. |
 | **Rastreabilidade** | RF03, RF04, RN05, RN06. |
 | **Status** | 🟢 Aprovado |
@@ -297,7 +297,7 @@ pergunta adicionada e quiz apareceu publicado na listagem por Playwright e CT-WE
 | **ID** | CT-QUIZ-008 |
 | **Título** | Editar pergunta em rascunho |
 | **Objetivo** | permitir ao proprietário corrigir enunciado, opções e alternativa correta antes da publicação. |
-| **Tipo** | Positivo |
+| **Tipo** | Manual — Positivo |
 | **Técnica aplicada** | Não indicada no registro original. |
 | **Rastreabilidade** | RF03, RN04–RN05. |
 | **Status** | ⚪ Não Executado |
@@ -336,7 +336,7 @@ Não executado / NE / Pendente.
 | **ID** | CT-QUIZ-009 |
 | **Título** | Título 2/3/80/81 caracteres |
 | **Objetivo** | verificar mínimo e máximo do título; RF02/RN03. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · BVA |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -373,7 +373,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-QUIZ-010 |
 | **Título** | Título vazio, espaços e trim |
 | **Objetivo** | testar texto ausente, whitespace e espaços periféricos; RF02/RN03. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · EP |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -410,7 +410,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-QUIZ-011 |
 | **Título** | Editar rascunho próprio |
 | **Objetivo** | confirmar edição de dados e persistência no processo; RF02/RN03. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · UC |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -447,7 +447,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-QUIZ-012 |
 | **Título** | Não proprietário e anônimo tentam editar/excluir |
 | **Objetivo** | validar autorização nas duas operações; RF02/RN04. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · DT |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -484,7 +484,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-QUIZ-013 |
 | **Título** | Exclusão de draft e bloqueio de quiz publicado |
 | **Objetivo** | cobrir exclusão permitida e estado incompatível; RF02/RN04. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · DT/STM |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -521,7 +521,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-QUIZ-014 |
 | **Título** | Publicação: dono, vazio e repetição |
 | **Objetivo** | testar decisão de publicação por autoria e conteúdo; RF04/RN06. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · DT/STM |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -558,7 +558,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-QUIZ-015 |
 | **Título** | Encerramento e transições inválidas |
 | **Objetivo** | cobrir published→closed e operações repetidas; RF04/RN06. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · STM |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -595,7 +595,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-QUIZ-016 |
 | **Título** | Listagem/detalhe por estado e gabarito |
 | **Objetivo** | verificar exposição pública somente do estado elegível e proteção do gabarito; RF05/RN06. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · EP/DT |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -632,7 +632,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-QUIZ-017 |
 | **Título** | Excluir quiz após tentativa registrada |
 | **Objetivo** | validar a restrição de exclusão por estado de participação; RF02/RN04. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · EP/DT |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -669,7 +669,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-QUIZ-018 |
 | **Título** | Fronteiras do título na edição |
 | **Objetivo** | comparar validação do título na criação e na edição; RF02/RN03. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · BVA |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |

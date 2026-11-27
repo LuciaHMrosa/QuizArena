@@ -34,7 +34,7 @@
 | **ID** | CT-DOC-001 |
 | **Título** | Swagger acessível |
 | **Objetivo** | validar documentação de API renderizada. |
-| **Tipo** | Positivo |
+| **Tipo** | Manual — Positivo |
 | **Técnica aplicada** | Não indicada no registro original. |
 | **Rastreabilidade** | RF09. |
 | **Status** | 🔴 Reprovado |
@@ -72,7 +72,7 @@ página HTML/título carregou, `.swagger-ui` não renderizou; CSS/JS retornaram 
 | **ID** | CT-DOC-002 |
 | **Título** | Recursos do Swagger e contrato OpenAPI |
 | **Objetivo** | validar UI, scripts/styles, favicon e especificação; RF09. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · INT |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚫ Falha reproduzível, status formal não indicado |
@@ -109,7 +109,7 @@ Reproduzível com falha; consultar BUG-DOC-001 e sessão Playwright atualizada.
 | **ID** | CT-DOC-003 |
 | **Título** | Contrato descreve todas as rotas implementadas |
 | **Objetivo** | detectar divergência entre OpenAPI e router; RF09. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · INT |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -146,7 +146,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-INT-001 |
 | **Título** | Dados disponíveis entre requests e isolamento por usuário |
 | **Objetivo** | verificar armazenamento durante o processo sem atribuir persistência durável; RF02/RF06/RNF. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · INT |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -183,7 +183,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-UI-001 |
 | **Título** | Layout desktop, tablet e mobile |
 | **Objetivo** | comparar componentes principais; RNF01/RNF02. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · COMP |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -220,7 +220,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-UI-002 |
 | **Título** | Navegação por teclado e labels |
 | **Objetivo** | verificar acessibilidade básica; RNF02. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · COMP |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -257,7 +257,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-UI-003 |
 | **Título** | Estados vazios e feedback de erro/sucesso |
 | **Objetivo** | avaliar mensagens e estados de interface; RNF01/RNF05. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · EP |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
@@ -294,7 +294,7 @@ Pendente / NE / Não capturada.
 | **ID** | CT-INT-002 |
 | **Título** | Isolamento de sessão entre duas contas |
 | **Objetivo** | conferir isolamento de identidade entre cookies em requests concorrentes/sequenciais; RF01/RF02/RNF03. |
-| **Tipo** | Não informado no caso |
+| **Tipo** | Manual |
 | **Técnica aplicada** | M · INT/segurança |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
