@@ -1,1 +1,3 @@
-QuizArena · QA learning project · Defects preserved for reproducible practice · [Repository](https://github.com/LuciaHMrosa/QuizArena) · [README](https://github.com/LuciaHMrosa/QuizArena#readme)
+> **QuizArena — Projeto de Portfólio | Mentoria de Testes e Qualidade de Software**
+
+[🏠 Início](Home) · [📚 Repositório](https://github.com/LuciaHMrosa/QuizArena) · [🐞 Issues](https://github.com/LuciaHMrosa/QuizArena/issues)

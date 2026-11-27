@@ -1,6 +1,4 @@
-# QA strategy
-
-# Estratégia de testes — QuizArena
+# 🧭 Estratégia de Testes — QuizArena
 
 ## Níveis e foco
 
@@ -20,14 +18,10 @@
 5. Ranking e desempates.
 6. Usabilidade, responsividade e documentação.
 
-## Automação
+## 🤖 Automação
 
 Automatizar verificações estáveis de regras repetíveis. Testes de API criam sessões e dados; Cypress verifica interação pelo navegador e layout. A suíte não substitui exploração visual; seletor e asserção devem afirmar comportamento de negócio. Falha de infraestrutura deve ser triada antes de registrar defeito de produto.
 
 ## Gestão de defeitos
 
 Usar prefixo por domínio (`BUG-AUTH`, `BUG-QUIZ`, `BUG-PLAY`, `BUG-RANK`, `BUG-UI`). Classificar severidade pela consequência observada, prioridade pela urgência e relacionar RF/RN, CTN e CT. Issue só é aberta após reprodução; suspeita sem reprodução fica como observação pendente.
-
----
-
-[Home](Home) · [Project overview](Project-Overview) · [Test cases](Test-Scenarios) · [Traceability](Traceability-Matrix) · [Reports](QA-Final-Report) · [Defects](Defects) · [Automation](Automation-Strategy)

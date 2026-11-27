@@ -1,6 +1,4 @@
-# Requirements specification
-
-# QuizArena — visão, requisitos e regras
+# 🗺️ Especificação de Requisitos — QuizArena
 
 ## Objetivo e escopo
 
@@ -50,7 +48,3 @@ Aplicação web de quizzes que permite criar desafios, participar uma vez, consu
 1. Cadastro/login → exploração → seleção do quiz → envio de todas respostas → resultado → ranking.
 2. Login → criação de rascunho → pergunta e alternativas → publicação → listagem pública.
 3. Login como outro usuário → tentativa de editar conteúdo alheio → bloqueio por autorização.
-
----
-
-[Home](Home) · [Project overview](Project-Overview) · [Test cases](Test-Scenarios) · [Traceability](Traceability-Matrix) · [Reports](QA-Final-Report) · [Defects](Defects) · [Automation](Automation-Strategy)

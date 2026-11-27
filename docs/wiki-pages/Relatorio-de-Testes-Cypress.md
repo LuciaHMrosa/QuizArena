@@ -1,4 +1,4 @@
-# Cypress test report
+# 📑 Relatório de Testes Cypress — QuizArena
 
 ## Cypress — 7 testes
 
@@ -13,11 +13,3 @@
 | CT-WEB-AUTH-002 | Login inválido apresenta feedback sem sessão | Passou |
 
 **Execução:** `CYPRESS_BASE_URL=http://localhost:3001 npm run test:e2e`, 26/11/2026. Electron 130 headless: 7 testes, 5 passaram, 2 falharam, 0 bloqueados. Capturas automáticas estão em `cypress/screenshots/` (ignoradas pelo Git); evidências duráveis dos defeitos estão em `docs/evidencias/`.
-
-
-
-The current complete run is recorded in [Execution report](Execution-Report).
-
----
-
-[Home](Home) · [Project overview](Project-Overview) · [Test cases](Test-Scenarios) · [Traceability](Traceability-Matrix) · [Reports](QA-Final-Report) · [Defects](Defects) · [Automation](Automation-Strategy)

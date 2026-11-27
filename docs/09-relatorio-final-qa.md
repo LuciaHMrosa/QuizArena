@@ -1,6 +1,6 @@
 # Relatório final de QA — QuizArena
 
-**Status:** revisão local concluída; aplicação mantida com defeitos confirmados reprodutíveis. Nenhuma publicação remota realizada.
+**Status:** revisão concluída; repositório e Wiki publicados. Aplicação mantida com defeitos confirmados reprodutíveis; a reorganização documental não alterou nem corrigiu o código.
 
 ## Escopo e inventário
 
@@ -28,4 +28,4 @@ O store é em memória; CT-API-INT-001 demonstra consistência entre requests du
 
 ## Conclusão
 
-O material local está preparado para revisão como projeto de prática de QA, com resultados atuais e defeitos preservados. Não se recomenda declarar o build sem defeitos: há quatro defeitos confirmados e cobertura planejada ainda não executada. A publicação no GitHub aguarda autorização da usuária.
+O projeto está publicado como material de prática de QA, com resultados registrados e defeitos preservados. Não se recomenda declarar o build sem defeitos: há quatro defeitos confirmados e cobertura planejada ainda não executada.

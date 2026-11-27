@@ -1,6 +1,4 @@
-# BUG-QUESTION-001
-
-# 🐞 BUG-QUESTION-001 — Não é possível remover pergunta de um quiz em rascunho
+# 🐞 BUG-QUESTION-001
 
 ## 🐞 Descrição do Defeito
 
@@ -51,7 +49,7 @@ Não há botão de remoção no editor e a requisição DELETE retorna HTTP 404 
 
 ## 📸 Evidências
 
-- Editor sem controle de remoção: [`BUG-QUESTION-001-ui.png`](https://github.com/LuciaHMrosa/QuizArena/blob/main/docs/evidencias/BUG-QUESTION-001-ui.png).
+- Editor sem controle de remoção: [`BUG-QUESTION-001-ui.png`](https://github.com/LuciaHMrosa/QuizArena/blob/main/docs/[evidência BUG-QUESTION-001-ui.png](https://github.com/LuciaHMrosa/QuizArena/blob/main/docs/evidencias/BUG-QUESTION-001-ui.png)).
 - Requisição DELETE reproduzida via Playwright MCP; status 404 registrado no log exploratório.
 
 ## 💻 Ambiente
@@ -76,11 +74,6 @@ Comportamento reproduzido após a solicitação atual incluir explicitamente rem
 
 **Issue pública:** [BUG-QUESTION-001 #3](https://github.com/LuciaHMrosa/QuizArena/issues/3).
 
+## 🔗 GitHub Issue
 
-## GitHub issue
-
-[Open BUG-QUESTION-001](https://github.com/LuciaHMrosa/QuizArena/issues/3)
-
----
-
-[Home](Home) · [Project overview](Project-Overview) · [Test cases](Test-Scenarios) · [Traceability](Traceability-Matrix) · [Reports](QA-Final-Report) · [Defects](Defects) · [Automation](Automation-Strategy)
+[Consultar BUG-QUESTION-001](https://github.com/LuciaHMrosa/QuizArena/issues/3)

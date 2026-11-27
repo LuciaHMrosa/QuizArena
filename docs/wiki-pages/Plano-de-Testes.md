@@ -1,6 +1,4 @@
-# Test plan
-
-# Plano de testes — QuizArena 1.0
+# 📋 Plano de Testes — QuizArena
 
 ## Histórico
 
@@ -10,9 +8,9 @@
 
 ## Introdução e objetivos
 
-Validar os requisitos RF01–RF09 e RN01–RN10 nos fluxos de usuário, API e interface. Encontrar regressões nas regras de autorização, publicação e participação única. A execução é registrada em `[Execution report](Execution-Report)`; casos não executados permanecem identificados como não executados.
+Validar os requisitos RF01–RF09 e RN01–RN10 nos fluxos de usuário, API e interface. Encontrar regressões nas regras de autorização, publicação e participação única. A execução é registrada em `Resultados-da-Automacao`; casos não executados permanecem identificados como não executados.
 
-## Escopo
+## 🔎 Escopo
 
 **Inclui:** autenticação, CRUD mínimo e ciclo de vida do quiz, perguntas, participação, resultado, ranking, erros da API, navegação e responsividade básica.
 
@@ -38,10 +36,6 @@ Node.js 20+, npm, navegador Chromium via Cypress e Playwright MCP. Servidor loca
 - **Bloqueio:** ferramenta indisponível, ambiente fora do ar ou dado essencial inacessível. Informar motivo sem converter bloqueio em reprovação.
 - **Severidade:** crítica (bloqueia função central/dados), alta (regra central contornável), média (impacto funcional parcial), baixa (cosmético/alternativa simples).
 
-## Riscos e limitações
+## 🐞 Riscos e limitações
 
 Armazenamento volátil e sessão padrão em memória são apenas didáticos. O servidor não deve receber tráfego de produção. Uma execução local isolada não prova compatibilidade universal. O inventário completo do Wiki ArenaCup não ficou acessível; formatos de teste a seguir são uma adaptação consciente.
-
----
-
-[Home](Home) · [Project overview](Project-Overview) · [Test cases](Test-Scenarios) · [Traceability](Traceability-Matrix) · [Reports](QA-Final-Report) · [Defects](Defects) · [Automation](Automation-Strategy)

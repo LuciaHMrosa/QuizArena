@@ -1,6 +1,4 @@
-# Traceability matrix
-
-# Matriz de rastreabilidade
+# 🔗 Matriz de Rastreabilidade — QuizArena
 
 | Requisito/regra | Cenário | Casos | Automação prevista |
 |---|---|---|---|
@@ -17,10 +15,6 @@
 | RF03, contrato OpenAPI | CTN-QUESTION-INPUT-TYPE — tipo das alternativas | CT-API-QUESTION-001 | API; BUG-API-002 |
 | RF02/RF03/RF04 | CTN-INT — integração e leitura entre requests | CT-API-INT-001 | API |
 
-## Defeitos e execuções
+## 🐞 Defeitos e execuções
 
 Defeitos confirmados na revisão local: BUG-DOC-001, BUG-QUESTION-001, BUG-API-001 e BUG-API-002. Registros estão em `docs/defeitos/`; Issues remotas não foram criadas, aguardam autorização de publicação.
-
----
-
-[Home](Home) · [Project overview](Project-Overview) · [Test cases](Test-Scenarios) · [Traceability](Traceability-Matrix) · [Reports](QA-Final-Report) · [Defects](Defects) · [Automation](Automation-Strategy)

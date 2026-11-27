@@ -1,6 +1,4 @@
-# Automation strategy
-
-# Seleção de cenários para automação
+# 🤖 Estratégia de Automação — QuizArena
 
 | Caso automatizado | Risco coberto | Camada | Motivo |
 |---|---|---|---|
@@ -15,16 +13,4 @@
 
 ## Limites da seleção
 
-Esta é a seleção implementada na suíte inicial. Não é prova de cobertura completa; os demais casos manuais permanecem rastreados em `[Test scenarios and cases](Test-Scenarios)`.
-
-
-
-## Tool roles
-
-- **Node test runner + fetch:** deterministic API contract, integration, validation, state and authorization checks.
-- **Cypress:** repeatable browser-level flows and basic responsive regression.
-- **Playwright MCP:** human-guided exploration of the running application, navigation, visual state, browser console and unexpected behavior. Exploration is documented separately and is not treated as automated pass/fail coverage.
-
----
-
-[Home](Home) · [Project overview](Project-Overview) · [Test cases](Test-Scenarios) · [Traceability](Traceability-Matrix) · [Reports](QA-Final-Report) · [Defects](Defects) · [Automation](Automation-Strategy)
+Esta é a seleção implementada na suíte inicial. Não é prova de cobertura completa; os demais casos manuais permanecem rastreados em `Casos-de-Teste`.

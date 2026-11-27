@@ -1,6 +1,4 @@
-# BUG-DOC-001
-
-# 🐞 BUG-DOC-001 — Swagger UI não carregava seus arquivos estáticos
+# 🐞 BUG-DOC-001
 
 ## 🐞 Descrição do Defeito
 
@@ -49,8 +47,8 @@ Swagger UI renderiza o contrato, com estilos e operações disponíveis; recurso
 
 ## 📸 Evidências
 
-- Log real antes da correção: [`BUG-DOC-001-console.log`](https://github.com/LuciaHMrosa/QuizArena/blob/main/docs/evidencias/BUG-DOC-001-console.log).
-- Captura da interface inoperante após restaurar o defeito: [`BUG-DOC-001-swagger-inoperante.png`](https://github.com/LuciaHMrosa/QuizArena/blob/main/docs/evidencias/BUG-DOC-001-swagger-inoperante.png).
+- Log real antes da correção: [`BUG-DOC-001-console.log`](https://github.com/LuciaHMrosa/QuizArena/blob/main/docs/[evidência BUG-DOC-001-console.log](https://github.com/LuciaHMrosa/QuizArena/blob/main/docs/evidencias/BUG-DOC-001-console.log)).
+- Captura da interface inoperante após restaurar o defeito: [`BUG-DOC-001-swagger-inoperante.png`](https://github.com/LuciaHMrosa/QuizArena/blob/main/docs/[evidência BUG-DOC-001-swagger-inoperante.png](https://github.com/LuciaHMrosa/QuizArena/blob/main/docs/evidencias/BUG-DOC-001-swagger-inoperante.png)).
 
 ## 💻 Ambiente
 
@@ -73,11 +71,6 @@ Durante uma rodada anterior, a correção temporária montou `swaggerUi.serve` e
 
 **Issue pública:** [BUG-DOC-001 #1](https://github.com/LuciaHMrosa/QuizArena/issues/1).
 
+## 🔗 GitHub Issue
 
-## GitHub issue
-
-[Open BUG-DOC-001](https://github.com/LuciaHMrosa/QuizArena/issues/1)
-
----
-
-[Home](Home) · [Project overview](Project-Overview) · [Test cases](Test-Scenarios) · [Traceability](Traceability-Matrix) · [Reports](QA-Final-Report) · [Defects](Defects) · [Automation](Automation-Strategy)
+[Consultar BUG-DOC-001](https://github.com/LuciaHMrosa/QuizArena/issues/1)

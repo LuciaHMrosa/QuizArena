@@ -1,6 +1,4 @@
-# Test techniques
-
-# Aplicação das técnicas de teste
+# 🧪 Técnicas de Teste — QuizArena
 
 Este documento relaciona técnicas a partições e casos executáveis. As técnicas não são só categorias: cada linha mostra entradas/condições que foram derivadas em testes específicos.
 
@@ -18,7 +16,3 @@ Este documento relaciona técnicas a partições e casos executáveis. As técni
 | Compatibilidade/responsividade | Viewport desktop, tablet e mobile; navegação, formulários, tabela de ranking e Swagger | CT-UI-001–006; EX-02 |
 
 **Estado de execução:** casos que ainda não foram executados estão como `NE`. A lista de casos cobre as partições planejadas; execução não é inferida a partir da documentação.
-
----
-
-[Home](Home) · [Project overview](Project-Overview) · [Test cases](Test-Scenarios) · [Traceability](Traceability-Matrix) · [Reports](QA-Final-Report) · [Defects](Defects) · [Automation](Automation-Strategy)

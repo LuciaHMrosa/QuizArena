@@ -1,6 +1,4 @@
-# BUG-API-001
-
-# 🐞 BUG-API-001 — API aceita valor numérico no campo name do cadastro
+# 🐞 BUG-API-001
 
 ## 🐞 Descrição do Defeito
 
@@ -69,11 +67,6 @@ Reproduzido na suíte API; comportamento preservado para acompanhamento.
 
 **Issue pública:** [BUG-API-001 #4](https://github.com/LuciaHMrosa/QuizArena/issues/4).
 
+## 🔗 GitHub Issue
 
-## GitHub issue
-
-[Open BUG-API-001](https://github.com/LuciaHMrosa/QuizArena/issues/4)
-
----
-
-[Home](Home) · [Project overview](Project-Overview) · [Test cases](Test-Scenarios) · [Traceability](Traceability-Matrix) · [Reports](QA-Final-Report) · [Defects](Defects) · [Automation](Automation-Strategy)
+[Consultar BUG-API-001](https://github.com/LuciaHMrosa/QuizArena/issues/4)

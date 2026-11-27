@@ -1,6 +1,4 @@
-# BUG-API-002
-
-# 🐞 BUG-API-002 — API converte alternativas numéricas para texto
+# 🐞 BUG-API-002
 
 ## 🐞 Descrição do Defeito
 
@@ -70,11 +68,6 @@ Reproduzido na suíte API; comportamento preservado para acompanhamento.
 
 **Issue pública:** [BUG-API-002 #2](https://github.com/LuciaHMrosa/QuizArena/issues/2).
 
+## 🔗 GitHub Issue
 
-## GitHub issue
-
-[Open BUG-API-002](https://github.com/LuciaHMrosa/QuizArena/issues/2)
-
----
-
-[Home](Home) · [Project overview](Project-Overview) · [Test cases](Test-Scenarios) · [Traceability](Traceability-Matrix) · [Reports](QA-Final-Report) · [Defects](Defects) · [Automation](Automation-Strategy)
+[Consultar BUG-API-002](https://github.com/LuciaHMrosa/QuizArena/issues/2)

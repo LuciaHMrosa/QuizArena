@@ -1,6 +1,4 @@
-# QA policy
-
-# Política de testes — QuizArena
+# 🧪 Política de Testes — QuizArena
 
 **Versão:** 1.0 · **Data:** 26/11/2026
 
@@ -20,7 +18,3 @@ Qualidade é verificada por evidência de execução e rastreabilidade entre nec
 ## Papéis e aprovação
 
 Autora/testadora conduz especificação, execução e triagem. A conclusão deve indicar escopo, riscos residuais e limitações; não há aprovação de release declarada sem os critérios do plano e evidência registrada.
-
----
-
-[Home](Home) · [Project overview](Project-Overview) · [Test cases](Test-Scenarios) · [Traceability](Traceability-Matrix) · [Reports](QA-Final-Report) · [Defects](Defects) · [Automation](Automation-Strategy)
