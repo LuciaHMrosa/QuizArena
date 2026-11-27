@@ -33,24 +33,24 @@
 |---|---|
 | **ID** | CT-PLAY-010 |
 | **Título** | Participação repetida e resultado próprio/terceiro |
-| **Objetivo** | garantir tentativa única e privacidade; RF06/RF07/RN08. |
+| **Objetivo** | garantir tentativa única e privacidade |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · DT/STM |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF06/RF07/RN08 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | usuário A participou com 1/2; usuário B nunca participou. |
+| **Pré-Condições** | usuário A participou com 1/2 |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | usuário A participou com 1/2; usuário B nunca participou. |
+| Dados utilizados | usuário B nunca participou. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | A reenvia respostas; A consulta resultado; B consulta resultado de A; anônimo consulta resultado. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -70,24 +70,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-PLAY-011 |
 | **Título** | Resultado do proprietário e quiz sem participação |
-| **Objetivo** | validar visão agregada do dono e resultado inexistente de participante; RF07. |
+| **Objetivo** | validar visão agregada do dono e resultado inexistente de participante |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · EP |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF07 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | quiz publicado sem attempts; sessão do dono e participante sem attempt. |
+| **Pré-Condições** | quiz publicado sem attempts |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | quiz publicado sem attempts; sessão do dono e participante sem attempt. |
+| Dados utilizados | sessão do dono e participante sem attempt. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | dono consulta results; participante consulta results; comparar bodies. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -107,24 +107,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-PLAY-012 |
 | **Título** | Resultado percentual com divisão não inteira |
-| **Objetivo** | conferir arredondamento percentual; RF07/RN10. |
+| **Objetivo** | conferir arredondamento percentual |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · BVA/COMB |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF07/RN10 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | quiz com 3 perguntas; uma resposta correta. |
+| **Pré-Condições** | quiz com 3 perguntas |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | quiz com 3 perguntas; uma resposta correta. |
+| Dados utilizados | uma resposta correta. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | enviar respostas completas com score 1; consultar endpoint e tela do resultado. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -144,24 +144,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-RESULT-002 |
 | **Título** | Acesso a resultado sem autenticação e por terceiro |
-| **Objetivo** | validar a privacidade do resultado individual; RF07/RNF03. |
+| **Objetivo** | validar a privacidade do resultado individual |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · DT/privacidade |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF07/RNF03 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | participante A com tentativa; usuário B autenticado sem tentativa; contexto anônimo. |
+| **Pré-Condições** | participante A com tentativa |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | participante A com tentativa; usuário B autenticado sem tentativa; contexto anônimo. |
+| Dados utilizados | usuário B autenticado sem tentativa; contexto anônimo. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | consultar resultados como A, B, proprietário do quiz e anônimo; comparar status e campos retornados. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 

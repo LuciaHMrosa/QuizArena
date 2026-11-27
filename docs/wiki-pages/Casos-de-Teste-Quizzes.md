@@ -335,24 +335,24 @@ Não executado / NE / Pendente.
 |---|---|
 | **ID** | CT-QUIZ-009 |
 | **Título** | Título 2/3/80/81 caracteres |
-| **Objetivo** | verificar mínimo e máximo do título; RF02/RN03. |
+| **Objetivo** | verificar mínimo e máximo do título |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · BVA |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF02/RN03 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | sessão válida; títulos de comprimento 2, 3, 80 e 81, sem espaços externos. |
+| **Pré-Condições** | sessão válida |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | sessão válida; títulos de comprimento 2, 3, 80 e 81, sem espaços externos. |
+| Dados utilizados | títulos de comprimento 2, 3, 80 e 81, sem espaços externos. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | enviar quatro `POST /api/quizzes`; guardar status e contar quizzes após cada tentativa. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -372,24 +372,18 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-QUIZ-010 |
 | **Título** | Título vazio, espaços e trim |
-| **Objetivo** | testar texto ausente, whitespace e espaços periféricos; RF02/RN03. |
+| **Objetivo** | testar texto ausente, whitespace e espaços periféricos |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · EP |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF02/RN03 |
 | **Status** | ⚪ Não Executado |
 | **Pré-Condições** | títulos `""`, `"   "`, `"  Quiz QA  "`. |
-
-### 📦 Dados de Teste
-
-| Campo | Valor |
-|---|---|
-| Dados utilizados | títulos `""`, `"   "`, `"  Quiz QA  "`. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | criar um quiz para cada valor; consultar listagem e detalhe do criado. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -409,24 +403,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-QUIZ-011 |
 | **Título** | Editar rascunho próprio |
-| **Objetivo** | confirmar edição de dados e persistência no processo; RF02/RN03. |
+| **Objetivo** | confirmar edição de dados e persistência no processo |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · UC |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF02/RN03 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | draft próprio `Quiz Antigo`; novo título `Quiz Atualizado`, descrição `Descrição revisada`. |
+| **Pré-Condições** | draft próprio `Quiz Antigo` |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | draft próprio `Quiz Antigo`; novo título `Quiz Atualizado`, descrição `Descrição revisada`. |
+| Dados utilizados | novo título `Quiz Atualizado`, descrição `Descrição revisada`. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | criar rascunho; enviar `PATCH /api/quizzes/{id}`; consultar o mesmo ID e `/api/quizzes`. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -446,24 +440,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-QUIZ-012 |
 | **Título** | Não proprietário e anônimo tentam editar/excluir |
-| **Objetivo** | validar autorização nas duas operações; RF02/RN04. |
+| **Objetivo** | validar autorização nas duas operações |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · DT |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF02/RN04 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | draft do usuário A; sessão de B e depois sem cookie. |
+| **Pré-Condições** | draft do usuário A |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | draft do usuário A; sessão de B e depois sem cookie. |
+| Dados utilizados | sessão de B e depois sem cookie. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | B envia PATCH e DELETE; repetir sem cookie; consultar draft como A. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -483,24 +477,18 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-QUIZ-013 |
 | **Título** | Exclusão de draft e bloqueio de quiz publicado |
-| **Objetivo** | cobrir exclusão permitida e estado incompatível; RF02/RN04. |
+| **Objetivo** | cobrir exclusão permitida e estado incompatível |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · DT/STM |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF02/RN04 |
 | **Status** | ⚪ Não Executado |
 | **Pré-Condições** | dois drafts próprios, um permanece draft e outro é publicado com uma pergunta. |
-
-### 📦 Dados de Teste
-
-| Campo | Valor |
-|---|---|
-| Dados utilizados | dois drafts próprios, um permanece draft e outro é publicado com uma pergunta. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | DELETE primeiro draft; tentar DELETE no publicado; consultar ambos por ID/lista. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -520,24 +508,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-QUIZ-014 |
 | **Título** | Publicação: dono, vazio e repetição |
-| **Objetivo** | testar decisão de publicação por autoria e conteúdo; RF04/RN06. |
+| **Objetivo** | testar decisão de publicação por autoria e conteúdo |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · DT/STM |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF04/RN06 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | draft vazio; draft de A com uma pergunta; sessão A, sessão B e anônimo. |
+| **Pré-Condições** | draft vazio |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | draft vazio; draft de A com uma pergunta; sessão A, sessão B e anônimo. |
+| Dados utilizados | draft de A com uma pergunta; sessão A, sessão B e anônimo. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | tentar publicar draft vazio; B e anônimo publicam draft de A; A publica; A repete. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -557,24 +545,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-QUIZ-015 |
 | **Título** | Encerramento e transições inválidas |
-| **Objetivo** | cobrir published→closed e operações repetidas; RF04/RN06. |
+| **Objetivo** | cobrir published→closed e operações repetidas |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · STM |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF04/RN06 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | draft próprio e publicado próprio; sessões A, B e anônimo. |
+| **Pré-Condições** | draft próprio e publicado próprio |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | draft próprio e publicado próprio; sessões A, B e anônimo. |
+| Dados utilizados | sessões A, B e anônimo. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | encerrar draft; B e anônimo encerram quiz publicado; A encerra e repete; consultar lista pública. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -594,24 +582,18 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-QUIZ-016 |
 | **Título** | Listagem/detalhe por estado e gabarito |
-| **Objetivo** | verificar exposição pública somente do estado elegível e proteção do gabarito; RF05/RN06. |
+| **Objetivo** | verificar exposição pública somente do estado elegível e proteção do gabarito |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · EP/DT |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF05/RN06 |
 | **Status** | ⚪ Não Executado |
 | **Pré-Condições** | um draft, um published com resposta certa e um closed. |
-
-### 📦 Dados de Teste
-
-| Campo | Valor |
-|---|---|
-| Dados utilizados | um draft, um published com resposta certa e um closed. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | GET lista pública; GET detalhe para cada ID; pesquisar `correctOption` em todo JSON público. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -631,24 +613,18 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-QUIZ-017 |
 | **Título** | Excluir quiz após tentativa registrada |
-| **Objetivo** | validar a restrição de exclusão por estado de participação; RF02/RN04. |
+| **Objetivo** | validar a restrição de exclusão por estado de participação |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · EP/DT |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF02/RN04 |
 | **Status** | ⚪ Não Executado |
 | **Pré-Condições** | quiz publicado próprio, uma pergunta e uma tentativa registrada por participante. |
-
-### 📦 Dados de Teste
-
-| Campo | Valor |
-|---|---|
-| Dados utilizados | quiz publicado próprio, uma pergunta e uma tentativa registrada por participante. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | tentar excluir quiz publicado; encerrar se permitido; tentar excluir quiz encerrado; consultar o registro e a participação após cada resposta. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -668,24 +644,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-QUIZ-018 |
 | **Título** | Fronteiras do título na edição |
-| **Objetivo** | comparar validação do título na criação e na edição; RF02/RN03. |
+| **Objetivo** | comparar validação do título na criação e na edição |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · BVA |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF02/RN03 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | draft próprio; novos títulos com 2, 3, 80 e 81 caracteres. |
+| **Pré-Condições** | draft próprio |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | draft próprio; novos títulos com 2, 3, 80 e 81 caracteres. |
+| Dados utilizados | novos títulos com 2, 3, 80 e 81 caracteres. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | enviar PATCH para cada comprimento; após cada resposta, reler o quiz e comparar o título armazenado. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 

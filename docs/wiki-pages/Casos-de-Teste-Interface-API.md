@@ -71,24 +71,24 @@ página HTML/título carregou, `.swagger-ui` não renderizou; CSS/JS retornaram 
 |---|---|
 | **ID** | CT-DOC-002 |
 | **Título** | Recursos do Swagger e contrato OpenAPI |
-| **Objetivo** | validar UI, scripts/styles, favicon e especificação; RF09. |
+| **Objetivo** | validar UI, scripts/styles, favicon e especificação |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · INT |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF09 |
 | **Status** | ⚫ Falha reproduzível, status formal não indicado |
-| **Pré-Condições** | servidor iniciado; Chromium com console visível. |
+| **Pré-Condições** | servidor iniciado |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | servidor iniciado; Chromium com console visível. |
+| Dados utilizados | Chromium com console visível. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | abrir `/api-docs`; verificar `.swagger-ui`, número de operações, requests de CSS/JS e status de `/api-docs/openapi.yaml`. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -108,24 +108,18 @@ Reproduzível com falha; consultar BUG-DOC-001 e sessão Playwright atualizada.
 |---|---|
 | **ID** | CT-DOC-003 |
 | **Título** | Contrato descreve todas as rotas implementadas |
-| **Objetivo** | detectar divergência entre OpenAPI e router; RF09. |
+| **Objetivo** | detectar divergência entre OpenAPI e router |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · INT |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF09 |
 | **Status** | ⚪ Não Executado |
 | **Pré-Condições** | lista de rotas do `app.js` e `docs/openapi.yaml`. |
-
-### 📦 Dados de Teste
-
-| Campo | Valor |
-|---|---|
-| Dados utilizados | lista de rotas do `app.js` e `docs/openapi.yaml`. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | enumerar método+caminho de cada rota `/api`; comparar com `paths`; conferir parâmetros, requestBody e status para cada uma. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -145,24 +139,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-INT-001 |
 | **Título** | Dados disponíveis entre requests e isolamento por usuário |
-| **Objetivo** | verificar armazenamento durante o processo sem atribuir persistência durável; RF02/RF06/RNF. |
+| **Objetivo** | verificar armazenamento durante o processo sem atribuir persistência durável |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · INT |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF02/RF06/RNF |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | criar quiz e pergunta sob usuário A; manter sessão B separada. |
+| **Pré-Condições** | criar quiz e pergunta sob usuário A |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | criar quiz e pergunta sob usuário A; manter sessão B separada. |
+| Dados utilizados | manter sessão B separada. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | criar recursos via API; consultar como A e B; reiniciar servidor somente após salvar observação. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -189,17 +183,11 @@ Pendente / NE / Não capturada.
 | **Status** | ⚪ Não Executado |
 | **Pré-Condições** | viewport 1365×900, 768×1024 e 390×844. |
 
-### 📦 Dados de Teste
-
-| Campo | Valor |
-|---|---|
-| Dados utilizados | viewport 1365×900, 768×1024 e 390×844. |
-
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | abrir home, quizzes, editor, participação, resultado, ranking e Swagger em cada viewport; medir overflow e inspecionar corte/sobreposição. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -226,17 +214,11 @@ Pendente / NE / Não capturada.
 | **Status** | ⚪ Não Executado |
 | **Pré-Condições** | navegador desktop sem mouse durante percurso. |
 
-### 📦 Dados de Teste
-
-| Campo | Valor |
-|---|---|
-| Dados utilizados | navegador desktop sem mouse durante percurso. |
-
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | usar Tab/Shift+Tab/Enter nos menus, formulários e quiz; conferir foco; enviar formulários sem preencher campos requeridos. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -261,19 +243,19 @@ Pendente / NE / Não capturada.
 | **Técnica aplicada** | M · EP |
 | **Rastreabilidade** | Não discriminada no registro original. |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | lista/ranking vazios; login inválido; tentativa de publicar draft vazio; cadastro duplicado. |
+| **Pré-Condições** | lista/ranking vazios |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | lista/ranking vazios; login inválido; tentativa de publicar draft vazio; cadastro duplicado. |
+| Dados utilizados | login inválido; tentativa de publicar draft vazio; cadastro duplicado. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | reproduzir cada estado; avaliar clareza, consistência e ação sugerida; verificar que mensagem não some antes de ser lida. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -293,24 +275,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-INT-002 |
 | **Título** | Isolamento de sessão entre duas contas |
-| **Objetivo** | conferir isolamento de identidade entre cookies em requests concorrentes/sequenciais; RF01/RF02/RNF03. |
+| **Objetivo** | conferir isolamento de identidade entre cookies em requests concorrentes/sequenciais |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · INT/segurança |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF01/RF02/RNF03 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | duas contas A e B; quiz draft pertencente a A; cookies independentes. |
+| **Pré-Condições** | duas contas A e B |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | duas contas A e B; quiz draft pertencente a A; cookies independentes. |
+| Dados utilizados | quiz draft pertencente a A; cookies independentes. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | alternar requests autenticadas de A e B para `/api/auth/me`; tentar mutação como B; reler como A; repetir sem cookie. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 

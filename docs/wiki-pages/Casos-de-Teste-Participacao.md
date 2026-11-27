@@ -222,24 +222,24 @@ propriedade `correctOption` ausente no detalhe público / Aprovado / `npm run te
 |---|---|
 | **ID** | CT-PLAY-006 |
 | **Título** | Uma resposta incorreta e nenhuma correta |
-| **Objetivo** | validar score 0 e score parcial; RF06/RF07/RN10. |
+| **Objetivo** | validar score 0 e score parcial |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · COMB |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF06/RF07/RN10 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | published com duas perguntas; respostas `[0,0]` (nenhuma correta) e `[1,0]` (uma correta). |
+| **Pré-Condições** | published com duas perguntas |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | published com duas perguntas; respostas `[0,0]` (nenhuma correta) e `[1,0]` (uma correta). |
+| Dados utilizados | respostas `[0,0]` (nenhuma correta) e `[1,0]` (uma correta). |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | usar dois participantes inéditos; enviar respostas; ler score/total/percentage. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -259,24 +259,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-PLAY-007 |
 | **Título** | Vetor de resposta curto, longo e não numérico |
-| **Objetivo** | validar cardinalidade e tipo; RF06/RN09. |
+| **Objetivo** | validar cardinalidade e tipo |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · BVA/EP |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF06/RN09 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | quiz com duas questões; vetores `[0]`, `[0,1,0]`, `["0",1]`. |
+| **Pré-Condições** | quiz com duas questões |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | quiz com duas questões; vetores `[0]`, `[0,1,0]`, `["0",1]`. |
+| Dados utilizados | vetores `[0]`, `[0,1,0]`, `["0",1]`. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | enviar cada vetor sob sessões participantes diferentes; consultar tentativas do quiz. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -296,24 +296,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-PLAY-008 |
 | **Título** | Índice de resposta nas fronteiras |
-| **Objetivo** | validar índice permitido e fora do conjunto; RF06/RN09. |
+| **Objetivo** | validar índice permitido e fora do conjunto |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · BVA |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF06/RN09 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | pergunta com opções 0–3; submissões `-1`, `0`, `3`, `4`. |
+| **Pré-Condições** | pergunta com opções 0–3 |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | pergunta com opções 0–3; submissões `-1`, `0`, `3`, `4`. |
+| Dados utilizados | submissões `-1`, `0`, `3`, `4`. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | usar participante elegível distinto por tentativa; enviar vetor de tamanho correto; consultar resultado. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -333,24 +333,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-PLAY-009 |
 | **Título** | Anônimo, autor, quiz fechado e quiz draft |
-| **Objetivo** | validar elegibilidade por sessão, autoria e estado; RF06/RN07. |
+| **Objetivo** | validar elegibilidade por sessão, autoria e estado |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · DT |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF06/RN07 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | draft, published e closed; sessão de dono, outro usuário e nenhuma. |
+| **Pré-Condições** | draft, published e closed |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | draft, published e closed; sessão de dono, outro usuário e nenhuma. |
+| Dados utilizados | sessão de dono, outro usuário e nenhuma. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | tentar `POST attempts` em cada estado/identidade; consultar estado da participação. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -370,24 +370,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-PLAY-013 |
 | **Título** | Corpo de participação ausente ou malformado |
-| **Objetivo** | verificar robustez da submissão de respostas; RF06/RN09/RNF05. |
+| **Objetivo** | verificar robustez da submissão de respostas |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · EP/negativo |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF06/RN09/RNF05 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | participante elegível e quiz publicado; testar sem body, sem `answers`, objeto no lugar de array e valor não numérico. |
+| **Pré-Condições** | participante elegível e quiz publicado |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | participante elegível e quiz publicado; testar sem body, sem `answers`, objeto no lugar de array e valor não numérico. |
+| Dados utilizados | testar sem body, sem `answers`, objeto no lugar de array e valor não numérico. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | submeter cada body em sessões/quiz isolados; consultar tentativa e resultado após cada envio. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -407,24 +407,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-PLAY-014 |
 | **Título** | Participação em quiz encerrado |
-| **Objetivo** | testar elegibilidade no estado closed; RF04/RF06/RN06/RN07. |
+| **Objetivo** | testar elegibilidade no estado closed |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · STM/DT |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF04/RF06/RN06/RN07 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | quiz próprio publicado e depois encerrado; participante que ainda não tentou. |
+| **Pré-Condições** | quiz próprio publicado e depois encerrado |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | quiz próprio publicado e depois encerrado; participante que ainda não tentou. |
+| Dados utilizados | participante que ainda não tentou. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | encerrar como proprietário; tentar obter a tela de participação; enviar POST de answers; consultar tentativas e ranking. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 

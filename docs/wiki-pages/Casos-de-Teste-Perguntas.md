@@ -33,24 +33,24 @@
 |---|---|
 | **ID** | CT-QUESTION-001 |
 | **Título** | Duas e quatro alternativas válidas |
-| **Objetivo** | validar mínimo e máximo suportados pela interface; RF03/RN05. |
+| **Objetivo** | validar mínimo e máximo suportados pela interface |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · BVA |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF03/RN05 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | drafts próprios; pergunta `Qual opção?`; primeiro vetor de 2 opções, depois 4. |
+| **Pré-Condições** | drafts próprios |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | drafts próprios; pergunta `Qual opção?`; primeiro vetor de 2 opções, depois 4. |
+| Dados utilizados | pergunta `Qual opção?`; primeiro vetor de 2 opções, depois 4. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | adicionar pergunta em cada draft com índice correto 0 e último índice; consultar detalhes como dono. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -70,24 +70,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-QUESTION-002 |
 | **Título** | Enunciado e alternativas em branco |
-| **Objetivo** | validar campos vazios e whitespace; RF03/RN05. |
+| **Objetivo** | validar campos vazios e whitespace |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · EP |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF03/RN05 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | prompt vazio/`"   "`; opções com uma vazia entre duas preenchidas. |
+| **Pré-Condições** | prompt vazio/`"   "` |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | prompt vazio/`"   "`; opções com uma vazia entre duas preenchidas. |
+| Dados utilizados | opções com uma vazia entre duas preenchidas. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | enviar cada combinação no endpoint de perguntas e pela UI; recarregar draft. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -107,24 +107,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-QUESTION-003 |
 | **Título** | Índice correto abaixo, dentro e acima do limite |
-| **Objetivo** | validar fronteiras do índice correto; RF03/RN05. |
+| **Objetivo** | validar fronteiras do índice correto |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · BVA |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF03/RN05 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | duas opções; índices -1, 0, 1 e 2. |
+| **Pré-Condições** | duas opções |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | duas opções; índices -1, 0, 1 e 2. |
+| Dados utilizados | índices -1, 0, 1 e 2. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | enviar quatro tentativas para drafts limpos; consultar quantidade de questões. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -144,24 +144,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-QUESTION-004 |
 | **Título** | Proprietário edita conteúdo e gabarito |
-| **Objetivo** | validar edição de pergunta em draft; RF03/RN04–RN05. |
+| **Objetivo** | validar edição de pergunta em draft |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · UC |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF03/RN04–RN05 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | pergunta inicial `2+2?`, opções `4/5`, índice 0; atualização `3+3?`, opções `6/7`, índice 0. |
+| **Pré-Condições** | pergunta inicial `2+2?`, opções `4/5`, índice 0 |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | pergunta inicial `2+2?`, opções `4/5`, índice 0; atualização `3+3?`, opções `6/7`, índice 0. |
+| Dados utilizados | atualização `3+3?`, opções `6/7`, índice 0. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | criar pergunta; PATCH pergunta; consultar detalhe como dono. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -181,24 +181,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-QUESTION-005 |
 | **Título** | Editar pergunta de outro quiz e após publicação |
-| **Objetivo** | testar autoria e imutabilidade após publicar; RF03/RN04/RN09. |
+| **Objetivo** | testar autoria e imutabilidade após publicar |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · DT/STM |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF03/RN04/RN09 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | pergunta em draft A; pergunta em published A; sessão B. |
+| **Pré-Condições** | pergunta em draft A |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | pergunta em draft A; pergunta em published A; sessão B. |
+| Dados utilizados | pergunta em published A; sessão B. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | B tenta PATCH pergunta do draft; A tenta PATCH pergunta publicada; comparar conteúdo original. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -225,17 +225,11 @@ Pendente / NE / Não capturada.
 | **Status** | ⚪ Não Executado |
 | **Pré-Condições** | rascunho próprio com duas perguntas identificáveis. |
 
-### 📦 Dados de Teste
-
-| Campo | Valor |
-|---|---|
-| Dados utilizados | rascunho próprio com duas perguntas identificáveis. |
-
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | abrir editor; localizar ação de remoção na primeira pergunta; executar; reabrir editor e consultar API. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -255,24 +249,24 @@ Pendente / NE até reproduzir; registrar ausência de ação/rota se confirmado.
 |---|---|
 | **ID** | CT-QUESTION-007 |
 | **Título** | Matriz de edição por autoria e estado |
-| **Objetivo** | avaliar a interação entre proprietário, não proprietário, draft e published; RF03/RN04/RN05. |
+| **Objetivo** | avaliar a interação entre proprietário, não proprietário, draft e published |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · DT/STM |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF03/RN04/RN05 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | pergunta válida em draft A e outra pergunta publicada de A; cookies de A, B e anônimo. |
+| **Pré-Condições** | pergunta válida em draft A e outra pergunta publicada de A |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | pergunta válida em draft A e outra pergunta publicada de A; cookies de A, B e anônimo. |
+| Dados utilizados | cookies de A, B e anônimo. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | cada ator tenta PATCH nos dois estados; reler perguntas como proprietário após cada solicitação. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -292,24 +286,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-QUESTION-008 |
 | **Título** | Tipo e limites do índice da alternativa correta |
-| **Objetivo** | conferir índice correto numérico e suas fronteiras; RF03/RN05. |
+| **Objetivo** | conferir índice correto numérico e suas fronteiras |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · EP/BVA |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF03/RN05 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | draft limpo, duas opções preenchidas; valores `-1`, `0`, `1`, `2`, `"0"`, `null`. |
+| **Pré-Condições** | draft limpo, duas opções preenchidas |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | draft limpo, duas opções preenchidas; valores `-1`, `0`, `1`, `2`, `"0"`, `null`. |
+| Dados utilizados | valores `-1`, `0`, `1`, `2`, `"0"`, `null`. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | enviar uma criação por valor; consultar o total de perguntas e os dados aceitos. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 

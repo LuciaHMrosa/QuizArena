@@ -187,24 +187,24 @@ Não executado / NE / Pendente.
 |---|---|
 | **ID** | CT-AUTH-005 |
 | **Título** | Nome no limite inferior |
-| **Objetivo** | validar fronteira do nome; RF01/RN01. |
+| **Objetivo** | validar fronteira do nome |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · BVA |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF01/RN01 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | sessão limpa; nome `A`, e-mail `auth005@example.test`, senha `SenhaForte123`. |
+| **Pré-Condições** | sessão limpa |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | sessão limpa; nome `A`, e-mail `auth005@example.test`, senha `SenhaForte123`. |
+| Dados utilizados | nome `A`, e-mail `auth005@example.test`, senha `SenhaForte123`. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | abrir cadastro; enviar os valores; comparar o resultado web com `POST /api/auth/register` para os mesmos dados. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -224,24 +224,18 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-AUTH-006 |
 | **Título** | Nome vazio e espaços |
-| **Objetivo** | validar classe inválida de nome; RF01/RN01. |
+| **Objetivo** | validar classe inválida de nome |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · EP/BVA |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF01/RN01 |
 | **Status** | ⚪ Não Executado |
 | **Pré-Condições** | `name="   "`, e-mail válido inédito, senha `SenhaForte123`. |
-
-### 📦 Dados de Teste
-
-| Campo | Valor |
-|---|---|
-| Dados utilizados | `name="   "`, e-mail válido inédito, senha `SenhaForte123`. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | enviar primeiro por API; repetir no cadastro web; consultar `/api/auth/me` e tentar login. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -261,24 +255,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-AUTH-007 |
 | **Título** | Senha nos limites 7 e 8 |
-| **Objetivo** | conferir o limiar mínimo; RF01/RN01. |
+| **Objetivo** | conferir o limiar mínimo |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · BVA |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF01/RN01 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | duas contas/e-mails inéditos; senhas `Senha12` e `Senha123`. |
+| **Pré-Condições** | duas contas/e-mails inéditos |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | duas contas/e-mails inéditos; senhas `Senha12` e `Senha123`. |
+| Dados utilizados | senhas `Senha12` e `Senha123`. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | enviar os cadastros; comparar status HTTP e feedback da tela. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -298,24 +292,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-AUTH-008 |
 | **Título** | Login com caixa e espaços nas extremidades |
-| **Objetivo** | verificar normalização prevista do e-mail; RF01/RN02. |
+| **Objetivo** | verificar normalização prevista do e-mail |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · EP |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF01/RN02 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | conta `auth008@example.test` / `SenhaForte123`; login ` AUTH008@EXAMPLE.TEST `. |
+| **Pré-Condições** | conta `auth008@example.test` / `SenhaForte123` |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | conta `auth008@example.test` / `SenhaForte123`; login ` AUTH008@EXAMPLE.TEST `. |
+| Dados utilizados | login ` AUTH008@EXAMPLE.TEST `. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | sair; informar o e-mail com caixa alta e espaços; enviar; consultar `/api/auth/me`. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -335,24 +329,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-AUTH-009 |
 | **Título** | Login de usuário inexistente e senha incorreta |
-| **Objetivo** | separar duas classes inválidas sem revelar qual credencial existe; RF01. |
+| **Objetivo** | separar duas classes inválidas sem revelar qual credencial existe |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · EP |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF01 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | `inexistente009@example.test` / `SenhaForte123`; conta existente com senha `Errada123`. |
+| **Pré-Condições** | `inexistente009@example.test` / `SenhaForte123` |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | `inexistente009@example.test` / `SenhaForte123`; conta existente com senha `Errada123`. |
+| Dados utilizados | conta existente com senha `Errada123`. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | tentar login nas duas combinações; comparar status, mensagem e estado da sessão. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -372,24 +366,18 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-AUTH-010 |
 | **Título** | Identidade e logout via UI/API |
-| **Objetivo** | validar ciclo completo de sessão; RF01. |
+| **Objetivo** | validar ciclo completo de sessão |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · UC/INT |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF01 |
 | **Status** | ⚪ Não Executado |
 | **Pré-Condições** | conta criada para o teste com senha fictícia de pelo menos 8 caracteres. |
-
-### 📦 Dados de Teste
-
-| Campo | Valor |
-|---|---|
-| Dados utilizados | conta criada para o teste com senha fictícia de pelo menos 8 caracteres. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | entrar pela UI; verificar saudação; consultar `/api/auth/me`; sair; repetir consulta e abrir página protegida. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -409,24 +397,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-AUTH-011 |
 | **Título** | Reutilização do cookie após logout |
-| **Objetivo** | verificar se o cookie que autenticou uma sessão continua aceito depois do logout; RF01/RNF03. |
+| **Objetivo** | verificar se o cookie que autenticou uma sessão continua aceito depois do logout |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · STM/segurança |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF01/RNF03 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | conta de teste nova; capturar o valor integral do cookie antes do logout. |
+| **Pré-Condições** | conta de teste nova |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | conta de teste nova; capturar o valor integral do cookie antes do logout. |
+| Dados utilizados | capturar o valor integral do cookie antes do logout. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | registrar ou autenticar; salvar o cookie; consultar `/api/auth/me`; executar logout; repetir `/api/auth/me` reutilizando exatamente o cookie antigo. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 

@@ -71,24 +71,24 @@ API ordenou participações do fixture por 100% antes de 0%; regra horária/nome
 |---|---|
 | **ID** | CT-RANK-002 |
 | **Título** | Empate por horário e nome |
-| **Objetivo** | testar critérios secundários do ranking; RF08/RN10. |
+| **Objetivo** | testar critérios secundários do ranking |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · COMB |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF08/RN10 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | duas participações com mesmo percentual e timestamps iguais; nomes `Ana` e `Bia`. |
+| **Pré-Condições** | duas participações com mesmo percentual e timestamps iguais |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | duas participações com mesmo percentual e timestamps iguais; nomes `Ana` e `Bia`. |
+| Dados utilizados | nomes `Ana` e `Bia`. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | criar participações com fixture controlada; GET `/api/ranking`; repetir consulta. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
@@ -108,24 +108,24 @@ Pendente / NE / Não capturada.
 |---|---|
 | **ID** | CT-RANK-003 |
 | **Título** | Ranking vazio e múltiplos quizzes |
-| **Objetivo** | validar estado vazio e agregação global; RF08. |
+| **Objetivo** | validar estado vazio e agregação global |
 | **Tipo** | Manual |
 | **Técnica aplicada** | M · EP/INT |
-| **Rastreabilidade** | Não discriminada no registro original. |
+| **Rastreabilidade** | RF08 |
 | **Status** | ⚪ Não Executado |
-| **Pré-Condições** | ambiente sem attempts; depois uma tentativa em dois quizzes distintos. |
+| **Pré-Condições** | ambiente sem attempts |
 
 ### 📦 Dados de Teste
 
 | Campo | Valor |
 |---|---|
-| Dados utilizados | ambiente sem attempts; depois uma tentativa em dois quizzes distintos. |
+| Dados utilizados | depois uma tentativa em dois quizzes distintos. |
 
 ### 👣 Passos
 
 | Passo | Ação | Resultado Esperado | Status |
 |---:|---|---|---|
-| — | Passos não detalhados no registro original. | — | — |
+| 1 | abrir UI ranking vazio; criar tentativas; recarregar `/api/ranking` e tela. | — | — |
 
 > A fonte registra resultado esperado e status para o caso, não por etapa. Os campos individuais ficam sem atribuição para não inferir resultados.
 
